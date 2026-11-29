@@ -6431,8 +6431,8 @@ __metadata:
   linkType: hard
 
 "eslint-plugin-astro@npm:^3.0.0":
-  version: 3.2.2
-  resolution: "eslint-plugin-astro@npm:3.2.2"
+  version: 3.2.3
+  resolution: "eslint-plugin-astro@npm:3.2.3"
   dependencies:
     "@eslint-community/eslint-utils": "npm:^4.5.1"
     "@jridgewell/sourcemap-codec": "npm:^1.5.0"
@@ -6458,7 +6458,7 @@ __metadata:
       optional: true
     typescript-eslint:
       optional: true
-  checksum: 10c0/10d4a3b4dc1f139d35e668cf5af7cb634f6fc4e33e70b450b3e0b0d190cf795f5b86c680dfb3595d14d692f8ec6c738874df0a8a30b4f0d219eef1cdbe0ad9e4
+  checksum: 10c0/ef70aaebec4178b75e551e01546987386ea4ac318598ee84d34f4e178cb2ec6735a9fbf2bc97f5fac751e829f6f1653a9b49c6facc10258375564978e5827820
   languageName: node
   linkType: hard
 
