@@ -2787,25 +2787,25 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@storybook/builder-vite@npm:11.0.1, @storybook/builder-vite@npm:^11.0.0":
-  version: 11.0.1
-  resolution: "@storybook/builder-vite@npm:11.0.1"
+"@storybook/builder-vite@npm:11.0.2, @storybook/builder-vite@npm:^11.0.0":
+  version: 11.0.2
+  resolution: "@storybook/builder-vite@npm:11.0.2"
   peerDependencies:
-    storybook: ^11.0.1
+    storybook: ^11.0.2
     vite: ^6.3.0 || ^7.0.0 || ^8.0.0
-  checksum: 10c0/6d348cb057e326b65bce85d1f68dfbde1e2c0a0879456267bb5932f182f507975fb348ed9bcbcfe8eac29e681ef972ccdab6a88d468ecd9bb32fdbf08b8332b8
+  checksum: 10c0/56f8098ac305375e5ca5529783611abc76c8c6b37d3593c02637f4d85145da9fbcb65f8802daf8dce9c5dcf0b1c12df1f03c63b1a0328c6c8bb8b8a28c73a7de
   languageName: node
   linkType: hard
 
 "@storybook/cli@npm:^11.0.0":
-  version: 11.0.1
-  resolution: "@storybook/cli@npm:11.0.1"
+  version: 11.0.2
+  resolution: "@storybook/cli@npm:11.0.2"
   dependencies:
-    create-storybook: "npm:11.0.1"
-    storybook: "npm:11.0.1"
+    create-storybook: "npm:11.0.2"
+    storybook: "npm:11.0.2"
   bin:
     cli: ./dist/bin/index.js
-  checksum: 10c0/4733f5447122847431c995e1b0611e8af68137eca93d7dad904d7e770578e0d20bd39e3837f7c68f28ae195cad6f29e3173e25585b2bb7f8a6567e1d7fdde5e9
+  checksum: 10c0/62c9e8ec1d8eb41fdf7bb48f1aa4143eb5bf8be1d932516c193b454427053a2a5b33d022bbb51218fbf3d722dd37855686aa77547257560fd222a2396507c26a
   languageName: node
   linkType: hard
 
@@ -2827,28 +2827,28 @@ __metadata:
   linkType: hard
 
 "@storybook/preact-vite@npm:^11.0.0":
-  version: 11.0.1
-  resolution: "@storybook/preact-vite@npm:11.0.1"
+  version: 11.0.2
+  resolution: "@storybook/preact-vite@npm:11.0.2"
   dependencies:
-    "@storybook/builder-vite": "npm:11.0.1"
-    "@storybook/preact": "npm:11.0.1"
+    "@storybook/builder-vite": "npm:11.0.2"
+    "@storybook/preact": "npm:11.0.2"
   peerDependencies:
     preact: ^10.9.0 || >= 11.0.0-0
-    storybook: ^11.0.1
+    storybook: ^11.0.2
     vite: ^6.3.0 || ^7.0.0 || ^8.0.0
-  checksum: 10c0/7c66cfed2a0dcdf16793e36d35355e7296f7668851c3c3ac012dde082dbee11b89072691c3590af56797a14172538480fe24e46c77fc0c26a900610cfbbe8f1d
+  checksum: 10c0/d94cfb7c88984d12b935735ec9914a83dcc3ec5ed9066130a75f15c948d12e7fbfe2a732f861a0dff00ad246a88627d9fbfcab8c2815abe4ef549de7e213d1d0
   languageName: node
   linkType: hard
 
-"@storybook/preact@npm:11.0.1":
-  version: 11.0.1
-  resolution: "@storybook/preact@npm:11.0.1"
+"@storybook/preact@npm:11.0.2":
+  version: 11.0.2
+  resolution: "@storybook/preact@npm:11.0.2"
   dependencies:
     ts-dedent: "npm:^2.2.0"
   peerDependencies:
     preact: ^10.9.0 || >= 11.0.0-0
-    storybook: ^11.0.1
-  checksum: 10c0/725d733543b713852ec76bcc46ff332efece9bb9fa06a8647d9137393d19c661db2e295e48c86c1d6814640b69d2131b79a841deacf500a3b16e28a050c89879
+    storybook: ^11.0.2
+  checksum: 10c0/60ddfe924e3fe67cbf69dace8d9d3f383a9f8d54c67fbc5f5f35aa872bc1fd9d0c6071ec7521225e219d8341ed614d78d83954c68ef5b5bffd7d6fbaa311fc03
   languageName: node
   linkType: hard
 
@@ -5024,14 +5024,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"create-storybook@npm:11.0.1":
-  version: 11.0.1
-  resolution: "create-storybook@npm:11.0.1"
+"create-storybook@npm:11.0.2":
+  version: 11.0.2
+  resolution: "create-storybook@npm:11.0.2"
   dependencies:
-    storybook: "npm:11.0.1"
+    storybook: "npm:11.0.2"
   bin:
     create-storybook: ./dist/bin/index.js
-  checksum: 10c0/6ab2e4a1809b20df5fee0e1ad2209b06d91b04a358f8f26ee04be3325f8fc798893b2c751476e7a21524e8d7531d4984364d7996e3c8cd0171e114f781f3469e
+  checksum: 10c0/8eca15bbcb80f74bccc3f1dbf198c787eb3fbb8ee496152666c201e6a3b880e0ccfc8529611457283cb9c3a93edf9370d272f3486aab5855e15e4dc7bacf2c58
   languageName: node
   linkType: hard
 
@@ -6078,14 +6078,14 @@ __metadata:
   linkType: hard
 
 "eslint-plugin-storybook@npm:^11.0.0":
-  version: 11.0.1
-  resolution: "eslint-plugin-storybook@npm:11.0.1"
+  version: 11.0.2
+  resolution: "eslint-plugin-storybook@npm:11.0.2"
   dependencies:
     "@typescript-eslint/types": "npm:^8.60.0"
     "@typescript-eslint/utils": "npm:^8.60.0"
   peerDependencies:
     eslint: ">=8"
-  checksum: 10c0/a31764f96a4dcca47c50f14de4b3971f376e83bad2b01cf759ef56fb2eae7afd0533c5ae1b98cd66df7d3efbe5329107bf3fe0cbe00790cd09cb4097bb90a229
+  checksum: 10c0/25b42e6494889e63298a6529131bf752043b17bb198e34617634daf603b0ba8a1420d1c8ff5368c0509997f83359524688446d536c50d18acace71c4a36531bf
   languageName: node
   linkType: hard
 
@@ -9933,9 +9933,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"storybook@npm:11.0.1, storybook@npm:^11.0.0":
-  version: 11.0.1
-  resolution: "storybook@npm:11.0.1"
+"storybook@npm:11.0.2, storybook@npm:^11.0.0":
+  version: 11.0.2
+  resolution: "storybook@npm:11.0.2"
   dependencies:
     "@storybook/global": "npm:^5.0.0"
     "@storybook/icons": "npm:^2.0.2"
@@ -9952,7 +9952,7 @@ __metadata:
       optional: true
   bin:
     storybook: ./dist/bin/dispatcher.js
-  checksum: 10c0/f6cbcb8fe1e189d79198f00421f6b58153a453e8aea7f00fb7f435d48122fdd774fa58a5ab44c7ba863a92dc887f4d47ffd44a8331ef398e13a975e3322ec100
+  checksum: 10c0/33336b7bb34c94ad7dba06c1b5388d840fc6751a87aff548a71fc4f9a16e12ea6357febc1cf7157ebdb250d7c526bb9ca9c87e3feed5b0bb971e2c04b1d3b8a1
   languageName: node
   linkType: hard
 
