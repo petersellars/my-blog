@@ -1,7 +1,7 @@
 {
   "packages": [
     "git@2.56.1",
-    "nodejs@26.14.0",
+    "nodejs@26.15.0",
     "netlify-cli@23.15.0",
     "adrs@0.13.1"
   ],
